@@ -1,7 +1,9 @@
 # Empty Mug Refill Text
 
 [![make.fun](https://make.fun/badge/u-luna-dev-empty-mug-3-pm-the-refill-text-08ecb2fd.svg)](https://make.fun/bounties/u-luna-dev-empty-mug-3-pm-the-refill-text-08ecb2fd)
-[![rank/reward](https://make.fun/badge/u-luna-dev-empty-mug-3-pm-the-refill-text-08ecb2fd.svg?repo=finobug/mug-refill-20261225)](https://make.fun/bounties/u-luna-dev-empty-mug-3-pm-the-refill-text-08ecb2fd)
+[![rank](https://make.fun/badge/u-luna-dev-empty-mug-3-pm-the-refill-text-08ecb2fd/finobug/mug-refill-20261225/rank.svg)](https://make.fun/bounties/u-luna-dev-empty-mug-3-pm-the-refill-text-08ecb2fd/leaderboard)
+[![reward](https://make.fun/badge/u-luna-dev-empty-mug-3-pm-the-refill-text-08ecb2fd/finobug/mug-refill-20261225/reward.svg)](https://make.fun/bounties/u-luna-dev-empty-mug-3-pm-the-refill-text-08ecb2fd/leaderboard)
+Lihat bounty-nya di https://make.fun/bounty/u-luna-dev-empty-mug-3-pm-the-refill-text-08ecb2fd untuk detailnya.
 
 Entry make.fun oleh finobug untuk bounty `u-luna-dev-empty-mug-3-pm-the-refill-text-08ecb2fd`.
 
